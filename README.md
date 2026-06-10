@@ -1,73 +1,85 @@
-# React + TypeScript + Vite
+# 🍽 Recipe Finder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Recipe Finder application built using React and TypeScript that helps users discover and explore delicious recipes with a clean, responsive, and interactive user interface.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔍 Search recipes instantly
+🍜 Explore recipe details
+🧾 View ingredients and instructions
+📱 Responsive design for all screen sizes
+⚡ Fast and smooth user experience
+🎨 Modern and clean UI
+❤️ Save favorite recipes *(optional if added)*
+🌙 Dark Mode *(optional if added)*
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Technologies Used
 
-## Expanding the ESLint configuration
+React.js
+TypeScript
+HTML5
+CSS3
+REST API
+React Hooks (useState, useEffect)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📂 Project Structure
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```plaintext
+recipe-finder/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   ├── App.tsx
+│   └── main.tsx
+│
+├── public/
+├── package.json
+├── tsconfig.json
+└── README.md
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## ▶ Run Locally
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
+
+Open:
+
+```plaintext
+http://localhost:5173
+```
+
+---
+
+## 🎯 Learning Outcomes
+
+Component-based Development
+API Integration
+State Management using React Hooks
+TypeScript Fundamentals
+Responsive UI Design
+
+---
+
+## 📸 Screenshots
+<img width="959" height="473" alt="image" src="https://github.com/user-attachments/assets/44c76dee-a586-47f3-80b5-637928de438b" />
+
+<img width="959" height="475" alt="image" src="https://github.com/user-attachments/assets/3c01489d-0b0e-4c9d-ab95-5d2fdfc24dfa" />
+
+<img width="1915" height="942" alt="image" src="https://github.com/user-attachments/assets/86856bba-5eed-4b4c-b887-5fbd23dd0d19" />
+
+---
+
+## 👩‍💻 Author
+
+Anusha
