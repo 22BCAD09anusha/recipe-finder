@@ -78,6 +78,12 @@ Responsive UI Design
 
 <img width="1915" height="942" alt="image" src="https://github.com/user-attachments/assets/86856bba-5eed-4b4c-b887-5fbd23dd0d19" />
 
+<img width="326" height="334" alt="image" src="https://github.com/user-attachments/assets/fea7a72e-1ea7-4d2b-b878-fa6cb6449298" />
+
+<img width="1918" height="876" alt="image" src="https://github.com/user-attachments/assets/5be5c393-e9c8-4dad-81a5-8424ca3b3c83" />
+
+<img width="952" height="476" alt="image" src="https://github.com/user-attachments/assets/4f3e839a-1a55-4b49-8160-14c53c17c548" />
+
 ---
 
 ## 👩‍💻 Author
